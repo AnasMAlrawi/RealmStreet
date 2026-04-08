@@ -1,9 +1,20 @@
 import { Routes } from '@angular/router';
-import { PageNotFound } from './pages/page-not-found/page-not-found';
-
 export const routes: Routes = [
     {
-        component:PageNotFound,
-        path: "**",
+        path: 'login',
+        loadComponent: () => import('./features/auth/login/login').then(m => m.Login)
     },
+    {
+        path: 'signup',
+        loadComponent: () => import('./features/auth/signup/signup').then(m => m.Signup)
+    },
+    // {
+    //     path: '',
+    //     redirectTo: '',
+    //     pathMatch: 'full',
+    // },
+    // { 
+    //     path: '**',  
+    //     redirectTo: '',
+    // },
 ];
