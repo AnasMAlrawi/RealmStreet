@@ -4,6 +4,7 @@ export interface Stock {
   ticker: string;
   name: string;
   sector: string;
+  description: string;
   currentPrice: number;
   previousClose: number;
   volatility: number;
