@@ -1,0 +1,7 @@
+.price-up {
+  color: var(--positive);
+}
+
+.price-down {
+  color: var(--destructive);
+}

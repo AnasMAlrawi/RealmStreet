@@ -1,0 +1,24 @@
+<a [routerLink]="['/market', stock().ticker]"
+   class="bg-card border border-border flex flex-col gap-4 p-5 hover:border-primary/40 transition-colors">
+
+  <div class="flex items-start justify-between gap-2">
+    <div class="flex flex-col gap-0.5">
+      <span class="font-mono text-xs text-muted-foreground">{{ stock().ticker }}</span>
+      <span class="font-cinzel text-sm font-semibold text-foreground leading-snug">{{ stock().name }}</span>
+    </div>
+    <span class="text-xs text-muted-foreground border border-border px-2 py-0.5 whitespace-nowrap shrink-0">
+      {{ stock().sector }}
+    </span>
+  </div>
+
+  <div class="flex items-end justify-between">
+    <div class="flex items-baseline gap-1">
+      <span class="font-mono text-lg font-semibold text-foreground">{{ stock().currentPrice.toFixed(2) }}</span>
+      <span class="font-mono text-xs text-muted-foreground">Gold</span>
+    </div>
+    <span class="font-mono text-sm" [class]="isPositive() ? 'price-up' : 'price-down'">
+      {{ isPositive() ? '↑' : '↓' }} {{ formattedChange() }}
+    </span>
+  </div>
+
+</a>

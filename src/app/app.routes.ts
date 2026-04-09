@@ -15,6 +15,14 @@ export const routes: Routes = [
         loadComponent: () => import('./features/auth/signup/signup').then(m => m.Signup),
     },
     {
+        path: 'market',
+        loadComponent: () => import('./features/market/market/market').then(m => m.Market),
+    },
+    {
+        path: 'market/:ticker',
+        loadComponent: () => import('./features/market/stock-detail/stock-detail').then(m => m.StockDetail),
+    },
+    {
         path: 'error',
         loadComponent: () => import('./features/error/error').then(m => m.Error),
     },
