@@ -1,0 +1,40 @@
+<main class="min-h-screen flex flex-col items-center justify-center bg-background text-foreground px-6">
+  <div class="w-full max-w-sm text-center flex flex-col gap-10">
+
+    <!-- Branding -->
+    <div class="flex flex-col gap-3">
+      <p class="text-muted-foreground text-xs tracking-[0.4em] uppercase select-none">Est. Realm Year I</p>
+      <h1 class="font-cinzel text-5xl font-bold text-primary tracking-widest">RealmStreet</h1>
+      <p class="text-muted-foreground text-xs tracking-[0.25em] uppercase">The Fantasy Stock Exchange</p>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-border"></div>
+
+    <!-- Description -->
+    <p class="text-muted-foreground text-sm leading-relaxed">
+      Trade shares in dragon hoards, kingdom treasuries, wizard towers, and more.
+      Build your hoard, outpace the market, and claim your rank on the leaderboard.
+    </p>
+
+    <!-- Decorative tickers -->
+    <div class="flex justify-center gap-6 font-mono text-xs text-muted-foreground/40 select-none">
+      <span>DRGN <span class="ticker-up">↑ +4.2%</span></span>
+      <span>WZTWR <span class="ticker-down">↓ −1.8%</span></span>
+      <span>KTRSY <span class="ticker-up">↑ +0.9%</span></span>
+    </div>
+
+    <!-- CTA buttons -->
+    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+      <a routerLink="/signup"
+         class="px-8 py-3 bg-primary text-primary-foreground font-cinzel text-xs tracking-widest uppercase transition-opacity hover:opacity-80">
+        Enter the Realm
+      </a>
+      <a routerLink="/login"
+         class="px-8 py-3 border border-primary/40 text-primary font-cinzel text-xs tracking-widest uppercase transition-colors hover:bg-primary/10">
+        Sign In
+      </a>
+    </div>
+
+  </div>
+</main>

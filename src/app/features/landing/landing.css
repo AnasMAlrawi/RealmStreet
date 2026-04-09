@@ -1,0 +1,7 @@
+.ticker-up {
+  color: var(--positive);
+}
+
+.ticker-down {
+  color: var(--destructive);
+}
