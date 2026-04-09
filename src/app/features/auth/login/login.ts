@@ -37,7 +37,7 @@ export class Login {
     try {
       const { email, password } = this.form.value;
       await this.authService.logIn(email!, password!);
-      this.router.navigate(['/']); // TODO: redirect to /market once built
+      this.router.navigate(['/market']);
     } catch (err: any) {
       this.error.set(firebaseErrorMessages[err.code] ?? 'Something went wrong. Please try again.');
     } finally {
