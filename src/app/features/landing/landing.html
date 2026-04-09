@@ -4,7 +4,7 @@
     <!-- Branding -->
     <div class="flex flex-col gap-3">
       <p class="text-muted-foreground text-xs tracking-[0.4em] uppercase select-none">Est. Realm Year I</p>
-      <h1 class="font-cinzel text-5xl font-bold text-primary tracking-widest">RealmStreet</h1>
+      <h1 class="font-cinzel text-5xl font-bold text-primary tracking-widest">Realm Street</h1>
       <p class="text-muted-foreground text-xs tracking-[0.25em] uppercase">The Fantasy Stock Exchange</p>
     </div>
 
@@ -24,16 +24,16 @@
       <span>KTRSY <span class="ticker-up">↑ +0.9%</span></span>
     </div>
 
-    <!-- CTA buttons -->
-    <div class="flex flex-col sm:flex-row gap-3 justify-center">
-      <a routerLink="/signup"
+    <!-- CTA -->
+    <div class="flex flex-col items-center gap-4">
+      <a routerLink="/login"
          class="px-8 py-3 bg-primary text-primary-foreground font-cinzel text-xs tracking-widest uppercase transition-opacity hover:opacity-80">
         Enter the Realm
       </a>
-      <a routerLink="/login"
-         class="px-8 py-3 border border-primary/40 text-primary font-cinzel text-xs tracking-widest uppercase transition-colors hover:bg-primary/10">
-        Sign In
-      </a>
+      <p class="text-xs text-muted-foreground">
+        Not yet a member of the realm?
+        <a routerLink="/signup" class="text-primary hover:opacity-80 transition-opacity">Join now</a>
+      </p>
     </div>
 
   </div>

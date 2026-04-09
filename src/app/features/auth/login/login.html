@@ -1,1 +1,50 @@
-<p>login works!</p>
+<main class="min-h-screen flex flex-col items-center justify-center bg-background text-foreground px-6">
+  <div class="w-full max-w-sm flex flex-col gap-8">
+
+    <!-- Header -->
+    <div class="text-center flex flex-col gap-2">
+      <a routerLink="/" class="text-muted-foreground text-xs tracking-[0.3em] uppercase hover:text-primary transition-colors">
+        Realm Street
+      </a>
+      <h1 class="font-cinzel text-3xl font-bold text-primary tracking-wide">Sign In</h1>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-card border border-border flex flex-col gap-6 p-8">
+
+      @if (error()) {
+        <p class="text-destructive text-sm text-center">{{ error() }}</p>
+      }
+
+      <form [formGroup]="form" (ngSubmit)="onSubmit()" class="flex flex-col gap-4">
+
+        <div class="flex flex-col gap-1.5">
+          <label class="text-xs tracking-widest uppercase text-muted-foreground" for="email">Email</label>
+          <input id="email" type="email" formControlName="email"
+                 class="bg-input text-foreground border border-border px-3 py-2 text-sm w-full focus:outline-none focus:ring-1 focus:ring-ring placeholder:text-muted-foreground/50"
+                 placeholder="scribe@realm.com" />
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label class="text-xs tracking-widest uppercase text-muted-foreground" for="password">Password</label>
+          <input id="password" type="password" formControlName="password"
+                 class="bg-input text-foreground border border-border px-3 py-2 text-sm w-full focus:outline-none focus:ring-1 focus:ring-ring placeholder:text-muted-foreground/50"
+                 placeholder="••••••••" />
+        </div>
+
+        <button type="submit" [disabled]="loading()"
+                class="mt-2 px-8 py-3 bg-primary text-primary-foreground font-cinzel text-xs tracking-widest uppercase transition-opacity hover:opacity-80 disabled:opacity-40">
+          {{ loading() ? 'Signing In...' : 'Sign In' }}
+        </button>
+
+      </form>
+    </div>
+
+    <!-- Footer -->
+    <p class="text-center text-xs text-muted-foreground">
+      No account?
+      <a routerLink="/signup" class="text-primary hover:opacity-80 transition-opacity">Join the Realm</a>
+    </p>
+
+  </div>
+</main>
